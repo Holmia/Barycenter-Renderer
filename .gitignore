@@ -1,0 +1,47 @@
+# Build output
+build/
+build_*/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Visual Studio / MSVC
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.pdb
+*.ilk
+*.obj
+!models/**/*.obj
+*.tlog
+*.recipe
+*.lastbuildstate
+
+# Binaries and copied runtime libraries
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Renderer output images
+output.png
+phong.png
+texture.png
+normal.png
+bump.png
+displacement.png
+ci-output.png
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

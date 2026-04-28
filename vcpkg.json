@@ -1,0 +1,18 @@
+{
+  "name": "small-renderer",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "eigen3",
+    "glad",
+    "glfw3",
+    {
+      "name": "opencv",
+      "default-features": false,
+      "features": [
+        "highgui",
+        "jpeg",
+        "png"
+      ]
+    }
+  ]
+}
